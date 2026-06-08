@@ -1,0 +1,300 @@
+/* ABOUT PAGE */
+
+.about-section{
+  width:100%;
+  padding:40px 6%;
+  display:flex;
+  align-items:center;
+}
+
+/* MAIN LEFT + RIGHT */
+
+.about-container{
+
+  width:100%;
+  /* max-width:1200px; */
+  margin:auto;
+  display:grid;
+  grid-template-columns:2fr 1fr;
+  gap:20px;
+  align-items:center;
+}
+
+
+/* =================
+   LEFT ABOUT
+================= */
+
+.about-text{
+  width:100%;
+}
+
+
+.about-text h1{
+
+  font-size:clamp(45px,4vw,53px);
+  line-height:1.0;
+  color:#020617;
+  margin-bottom:10px;
+
+}
+
+.dark .about-text h1{
+
+  color:white;
+
+}
+
+.about-text h1 span{
+
+  color:#ff2d95;
+
+}
+
+
+
+.about-text p{
+
+  width:90%;
+  color:gray;
+
+  font-size:17px;
+  line-height:1.9;
+
+  margin-bottom:20px;
+
+}
+
+
+/* CONTACT BUTTON */
+
+
+.bottom-btn{
+
+  margin-top:35px;
+}
+
+
+.contact-btn{
+
+  padding:15px 35px;
+
+  border:none;
+  border-radius:12px;
+
+  background:#ff2d95;
+  color:white;
+
+  font-size:18px;
+  font-weight:600;
+
+  cursor:pointer;
+
+  transition:.3s;
+
+}
+
+
+.contact-btn:hover{
+
+  transform:translateY(-6px);
+
+  box-shadow:
+  0 10px 25px rgba(255,45,149,.4);
+
+}
+
+
+/* =================
+      SKILLS
+================= */
+
+
+.skills-section{
+
+  width:70%;
+
+}
+
+
+
+
+.skills-icons{
+
+  display:grid;
+
+  grid-template-columns:repeat(2,1fr);
+
+  gap:30px;
+
+}
+
+
+
+/* SKILL CARD */
+
+
+.skill{
+
+  height:140px;
+
+  background:#cbd8db;
+
+  border-radius:20px;
+
+
+  display:flex;
+  flex-direction:column;
+
+  justify-content:center;
+  align-items:center;
+
+
+  transition:.3s;
+
+  cursor:pointer;
+
+}
+
+.dark .skill{
+
+  background:#030613;
+
+}
+
+
+.skill:hover{
+
+  transform:translateY(-10px);
+
+  background:white;
+
+  box-shadow:
+  0 15px 35px rgba(0,0,0,.15);
+
+}
+
+
+
+/* ICON */
+
+
+.skill i{
+
+  font-size:55px;
+
+  color:#ff2d95;
+
+  margin-bottom:15px;
+
+  transition:.3s;
+
+}
+
+
+
+.skill:hover i{
+
+  transform:scale(1.2);
+
+}
+
+
+
+.skill p{
+
+  font-size:18px;
+
+  color:#020617;
+
+  font-weight:500;
+
+}
+
+.dark .skill p{
+
+  color:white;
+
+}
+
+.skill:hover p{
+
+  color:#ff2d95;
+
+}
+
+/* =================
+   RESPONSIVE
+================= */
+
+
+@media(max-width:900px){
+
+
+.about-section{
+
+ padding:50px 5%;
+
+}
+
+
+.about-container{
+
+ grid-template-columns:1fr;
+
+ gap:50px;
+
+}
+
+
+.about-text{
+
+ text-align:center;
+
+}
+
+
+.about-text p{
+
+ margin:auto;
+
+}
+
+
+.skills-section{
+
+ max-width:500px;
+
+ margin:auto;
+
+}
+
+
+}
+
+
+@media(max-width:500px){
+
+
+.skills-icons{
+
+ grid-template-columns:1fr;
+
+}
+
+
+.about-text h2{
+
+ font-size:30px;
+
+}
+
+
+.contact-btn{
+
+ width:100%;
+
+}
+
+
+}

@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #cbd8db;
+  box-sizing:border-box;
+  overflow-x:hidden;
+  font-family: Arial, sans-serif;
+   scroll-behavior:smooth;
+}
+
+.dark body {
+  background: #0f172a;
+}
+ 
+.home {
+display: flex;
+justify-content: center;
+text-align: center;
+padding: 30px 30px;
+width: 100%;
+}
