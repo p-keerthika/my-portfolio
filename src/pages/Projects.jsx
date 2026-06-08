@@ -1,8 +1,8 @@
 import "./Projects.css";
 // import Navbar from "../components/Navbar";
-import Todo from "../assets/To-do profile.png";
+import Todo from "../assets/To-do-profile.png";
 import Quize from "../assets/Quize.png";
-import Weather from "../assets/weather.png"
+import Weather from "../assets/Weather.png"
 
 function Projects() {
   const projects = [
